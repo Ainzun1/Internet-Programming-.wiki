@@ -9,9 +9,9 @@ The purpose of the development for this web page is to create a blogging website
 
 here is an exapmle of changing a Header. 
 Before
-![](https://github.com/Ainzun1/Internet-Programming-/pull/1/files#diff-62dd8b85eb5ac745f008d677b93e3a72)
+![before](https://github.com/Ainzun1/Internet-Programming-/pull/1/files#diff-62dd8b85eb5ac745f008d677b93e3a72)
 and this next picture is the after
-![]( https://github.com/Ainzun1/Internet-Programming-/pull/1/files#diff-534f75147a9a0672fab38a8c9db4e15c)
+![after]( https://github.com/Ainzun1/Internet-Programming-/pull/1/files#diff-534f75147a9a0672fab38a8c9db4e15c)
 
 
 references 
